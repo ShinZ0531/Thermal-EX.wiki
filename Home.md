@@ -1,3 +1,3 @@
 Welcome to the Thermal-EX wiki!
 
-TODO
+> _No matter when or where, may this enthusiasm be light and warmth. Dispelling cold and darkness, embracing every soul with shining._
